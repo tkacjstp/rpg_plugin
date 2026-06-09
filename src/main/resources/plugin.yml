@@ -1,0 +1,5 @@
+name: rpg_plugin
+version: '${version}'
+
+main: me.tkacjstp.rpg_plugin.rpg_plugin
+api-version: '26.1.2'
